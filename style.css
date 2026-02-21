@@ -1,0 +1,29 @@
+body{
+    background-color: black;
+    text-align: center;
+}
+
+h1{
+    color: Yellow;
+    font-size: 70px;
+}
+p{
+    color: white;
+    font-size: 20px;
+}
+
+#btn{
+    border-radius: 15px;
+    height: 60px;
+    width: 200px;
+    font-size: 21px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    background-color: aqua;
+    justify-content: center;
+    align-items: center;
+}
+
+h2{
+    color:forestgreen;
+}
